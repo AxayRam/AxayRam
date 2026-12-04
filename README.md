@@ -132,7 +132,7 @@ Standalone visitor access-control and occupancy-tracking system with a password-
 
 `ARM7` `LPC2148` `Keil µVision` `VIC / EINT1` `RTC` `UART0` `4x4 Keypad` `16x2 LCD` `Proteus` `Embedded C`
 
-**[View Repository →](https://github.com/AxayRam/SmartGate-LPC2148)**
+**[View Repository →](https://github.com/AxayRam/SmartGate-LPC2148-Visitor-Management-System)**
 
 ---
 
