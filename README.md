@@ -15,7 +15,7 @@
 ## About
 
 Embedded systems engineer focused on firmware development, hardware interfacing, and real-time behavior in resource-constrained systems.  
-I build end-to-end solutions across embedded C, Linux-based development, PCB design, and validation workflows.
+I build end-to-end solutions across embedded C, Linux-based development, PCB design, and validation workflows, from register-level ARM7 programming to RTOS-based Cortex-M firmware.
 
 Currently working on **industrial Modbus TCP weight measurement firmware** on STM32F4 with FreeRTOS, LwIP, and precision ADC interfacing for real-time load cell data acquisition and network telemetry.
 
@@ -25,16 +25,17 @@ Previously delivered a **smart home automation system** during an internship at 
 
 | Area | Skills |
 |---|---|
-| Firmware | Bare-metal C, HAL/LL drivers, RTOS task design, DMA transfers, interrupt-driven I/O |
+| Firmware | Bare-metal C, register-level programming (ARM7), HAL/LL drivers, RTOS task design, DMA transfers, interrupt-driven I/O (VIC, external interrupts) |
 | RTOS | FreeRTOS (CMSIS V2): tasks, semaphores, mutexes, queues, priority scheduling |
-| Hardware | Load cell interfacing, sensor integration, GPIO multiplexing, 7-segment display driving |
+| Hardware | Load cell interfacing, sensor integration, GPIO multiplexing, 7-segment display driving, 16x2 LCD (8-bit mode), 4x4 matrix keypad, on-chip RTC |
 | Protocols | UART, I2C, SPI, Ethernet (RMII), Modbus TCP, EtherCAT, Wi-Fi, HTTP, GSM, GPS |
 | Networking | LwIP TCP/IP stack, static IP configuration, Modbus TCP server, socket management |
-| Platforms | STM32F4 (Cortex-M4), ARM Cortex-M, ARM7, ESP32, AVR, Raspberry Pi |
+| Platforms | STM32F4 (Cortex-M4), ARM Cortex-M, ARM7 (NXP LPC2148), ESP32, AVR, Raspberry Pi |
 | PCB & EDA | Schematic design, EasyEDA, Gerber generation, BOM preparation, 3D PCB visualization |
 | Storage | Flash EEPROM emulation (log-structured), EEPROM drivers, non-volatile config management |
+| Security & Access Control | Password-protected modes, authentication lockout logic, role-based admin access, audit logging |
 | Linux | Shell scripting, GPIO, system programming, build tools |
-| Tools | STM32CubeIDE, STM32CubeMX, GDB, logic analyzer, PICSimLab, Git, VS Code |
+| Tools | STM32CubeIDE, STM32CubeMX, Keil µVision, Flash Magic, Proteus, GDB, logic analyzer, PICSimLab, Git, VS Code |
 
 ---
 
@@ -42,7 +43,7 @@ Previously delivered a **smart home automation system** during an internship at 
 
 **B.E. Electronics & Communication Engineering**
 
-Relevant Coursework: Embedded Systems · Microprocessors & Microcontrollers  · Computer Networks · Digital Electronics
+Relevant Coursework: Embedded Systems · Microprocessors & Microcontrollers · Computer Networks · Digital Electronics
 
 ---
 
@@ -55,6 +56,7 @@ Relevant Coursework: Embedded Systems · Microprocessors & Microcontrollers  · 
 
 ### Hardware Platforms
 ![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
+![LPC2148](https://img.shields.io/badge/NXP_LPC2148-ARM7-005DAA?style=for-the-badge&logo=arm&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-000000?style=for-the-badge&logo=espressif&logoColor=white)
 ![ARM](https://img.shields.io/badge/ARM_Cortex--M-0071C5?style=for-the-badge&logo=arm&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
@@ -64,9 +66,12 @@ Relevant Coursework: Embedded Systems · Microprocessors & Microcontrollers  · 
 ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-6DB33F?style=for-the-badge&logo=freertos&logoColor=white)
 ![LwIP](https://img.shields.io/badge/LwIP_TCP/IP-005571?style=for-the-badge&logo=internetcomputer&logoColor=white)
 
-### PCB & EDA Tools
+### IDEs, Simulation & PCB Tools
 ![EasyEDA](https://img.shields.io/badge/EasyEDA-2D8CFF?style=for-the-badge&logo=easyeda&logoColor=white)
 ![STM32CubeIDE](https://img.shields.io/badge/STM32CubeIDE-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
+![Keil](https://img.shields.io/badge/Keil_%C2%B5Vision-5C2D91?style=for-the-badge)
+![Flash Magic](https://img.shields.io/badge/Flash_Magic-ISP_Programmer-E34F26?style=for-the-badge)
+![Proteus](https://img.shields.io/badge/Proteus-Simulation-0066B3?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=Visual%20Studio%20Code&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -95,7 +100,6 @@ Production-grade industrial weighing system firmware for real-time load cell dat
 
 **[View Repository →](https://github.com/AxayRam/stm32-tcp-weight-system)**
 
-
 ---
 
 ### 2) Smart Home Automation System (IoT Internship)
@@ -114,7 +118,25 @@ End-to-end IoT solution with remote management and safety automation:
 
 ---
 
-### 3) LAN9252 EtherCAT SPI Evaluation Board
+### 3) SmartGate — Authorized Visitor Management System
+**NXP LPC2148 (ARM7TDMI-S) · Keil µVision · Register-Level Embedded C**
+
+Standalone visitor access-control and occupancy-tracking system with a password-protected, interrupt-driven RTC configuration mode. Tested on a Vector India LPC2148 development board and simulated in Proteus:
+
+- **Password-gated boot** with a 4-digit startup password and a 30-second lockout after 3 failed attempts
+- **Visitor validation:** 6-character alphanumeric IDs entered on a **4x4 matrix keypad** and checked against 10 authorized IDs stored in Flash; duplicate entries, unknown IDs, and over-capacity entries (10 visitors) are rejected
+- **Entry/exit tracking** with on-chip **RTC** timestamps and stay-duration calculation (`HH:MM:SS`), including midnight rollover handling
+- **Interrupt-driven admin mode** on **EINT1 (VIC channel 15)** with password protection and leap-year-aware editing of RTC date, weekday, and time
+- **16x2 LCD** (8-bit mode) for prompts and live clock, plus **UART0** (9600, 8N1) timestamped audit logs for a PC terminal
+- Modular firmware: separate drivers for LCD, keypad, RTC, UART, interrupts, and entry/exit/admin modes
+
+`ARM7` `LPC2148` `Keil µVision` `VIC / EINT1` `RTC` `UART0` `4x4 Keypad` `16x2 LCD` `Proteus` `Embedded C`
+
+**[View Repository →](https://github.com/AxayRam/SmartGate-LPC2148)**
+
+---
+
+### 4) LAN9252 EtherCAT SPI Evaluation Board
 **Industrial EtherCAT Slave PCB Design**
 
 Professional PCB design for an EtherCAT slave evaluation board based on the Microchip LAN9252 controller with SPI host interface. The repository includes production-ready hardware deliverables for review and fabrication.
@@ -133,7 +155,7 @@ Highlights:
 
 ---
 
-### 4) Strawman's Eye — Motion-Triggered Security Camera
+### 5) Strawman's Eye — Motion-Triggered Security Camera
 ESP32-CAM · PIR sensor · Telegram Bot API
 
 Low-power, event-driven security system:
@@ -146,7 +168,7 @@ Low-power, event-driven security system:
 
 ---
 
-### 5) Raspberry Pi 5 — Adaptive LED and Ultrasonic Sensor
+### 6) Raspberry Pi 5 — Adaptive LED and Ultrasonic Sensor
 Raspberry Pi 5 · C · WiringPi · HC-SR04
 
 Embedded C project running on Raspberry Pi 5:
@@ -160,7 +182,7 @@ Embedded C project running on Raspberry Pi 5:
 
 ---
 
-### 6) ESP32-CAM Wireless Surveillance System
+### 7) ESP32-CAM Wireless Surveillance System
 ESP32-CAM · C/Arduino Core · Telegram API
 
 Network-based surveillance prototype:
@@ -173,7 +195,7 @@ Network-based surveillance prototype:
 
 ---
 
-### 7) Women's Safety and GPS Tracking Device
+### 8) Women's Safety and GPS Tracking Device
 ARM7 · NEO-6M GPS · SIM800L GSM · EEPROM
 
 Embedded safety device for real-time location tracking and emergency response:
@@ -187,7 +209,7 @@ Embedded safety device for real-time location tracking and emergency response:
 
 ---
 
-### 8) PCM Audio Generator (DSP Project)
+### 9) PCM Audio Generator (DSP Project)
 C · Audacity · DSP
 
 Pulse Code Modulation implementation in C:
@@ -201,12 +223,12 @@ Pulse Code Modulation implementation in C:
 
 ---
 
-### 9) ARM Cortex-M Round Robin Task Scheduler
-
+### 10) ARM Cortex-M Round Robin Task Scheduler
 ARMv7-M Assembly · SysTick · QEMU · GDB
-- Implemented a bare-metal Round Robin scheduler for three tasks on ARM Cortex-M. 
-- Used separate stacks, manual context switching, and SysTick interrupts for task scheduling.
--  Debugged register and stack transitions using GDB and validated execution in QEMU.
+
+- Implemented a bare-metal Round Robin scheduler for three tasks on ARM Cortex-M
+- Used separate stacks, manual context switching, and SysTick interrupts for task scheduling
+- Debugged register and stack transitions using GDB and validated execution in QEMU
 
 `ARM Cortex-M Assembly` `RTOS Fundamentals` `Context Switching` `SysTick` `GDB` `QEMU`
 
@@ -285,6 +307,6 @@ Developing production-grade industrial weighing system firmware on STM32F4:
 
 **Open to embedded systems, firmware engineering, and PCB design opportunities.**
 
-*Last updated: April 2026*
+*Last updated: December 2026*
 
 </div>
