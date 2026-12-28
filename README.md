@@ -3,7 +3,7 @@
 # Axay Ram
 ### Embedded Systems, Firmware & PCB Design Engineer
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-axay--ram-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ram-axay)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ram--axay-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ram-axay)
 [![Email](https://img.shields.io/badge/Email-axay19392%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:axay19392@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-AxayRam-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/AxayRam)
 [![Profile Views](https://komarev.com/ghpvc/?username=AxayRam&color=0e75b6&style=flat-square&label=Profile+Views)](https://github.com/AxayRam)
@@ -60,12 +60,12 @@ Relevant Coursework: Embedded Systems · Microprocessors & Microcontrollers · C
 ![LPC2148](https://img.shields.io/badge/NXP_LPC2148-ARM7-005DAA?style=for-the-badge&logo=arm&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-000000?style=for-the-badge&logo=espressif&logoColor=white)
 ![ARM](https://img.shields.io/badge/ARM_Cortex--M-0071C5?style=for-the-badge&logo=arm&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22333?style=for-the-badge&logo=Raspberry%20Pi&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22333?style=for-the-badge&logo=raspberrypi&logoColor=white)
 
 ### RTOS & Middleware
 ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-6DB33F?style=for-the-badge&logo=freertos&logoColor=white)
-![LwIP](https://img.shields.io/badge/LwIP_TCP/IP-005571?style=for-the-badge&logo=internetcomputer&logoColor=white)
+![LwIP](https://img.shields.io/badge/LwIP_TCP%2FIP-005571?style=for-the-badge&logo=internetcomputer&logoColor=white)
 
 ### IDEs, Simulation & PCB Tools
 ![EasyEDA](https://img.shields.io/badge/EasyEDA-2D8CFF?style=for-the-badge&logo=easyeda&logoColor=white)
@@ -74,7 +74,7 @@ Relevant Coursework: Embedded Systems · Microprocessors & Microcontrollers · C
 ![Flash Magic](https://img.shields.io/badge/Flash_Magic-ISP_Programmer-E34F26?style=for-the-badge)
 ![Proteus](https://img.shields.io/badge/Proteus-Simulation-0066B3?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=Visual%20Studio%20Code&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ### Communication Protocols
@@ -250,7 +250,7 @@ Multi-file hospital administration and clinical patient-flow system built in C o
 
 `C` `Data Structures` `Linked List` `FIFO Queue` `LIFO Stack` `Dynamic Memory` `Binary File I/O` `Linux` `GCC`
 
-**[View Repository →](https://github.com/AxayRam/<your-hospital-repo-name>)**
+**[View Repository →](https://github.com/AxayRam/HOSPITAL_MANAGMENT)**
 
 ---
 
@@ -319,7 +319,7 @@ Developing production-grade industrial weighing system firmware on STM32F4:
 
 ## Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ram-axay)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ram-axay)
 [![Email](https://img.shields.io/badge/Gmail-Mail%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:axay19392@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AxayRam)
 
