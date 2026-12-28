@@ -307,9 +307,6 @@ Developing production-grade industrial weighing system firmware on STM32F4:
 
 ![Axay's GitHub Stats](https://github-readme-stats.vercel.app/api?username=AxayRam&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AxayRam&layout=compact&theme=tokyonight&hide_border=true&langs_count=6)
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=AxayRam&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
 </div>
 
