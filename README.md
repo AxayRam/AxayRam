@@ -220,7 +220,7 @@ Pulse Code Modulation implementation in C:
 
 `C` `DSP` `PCM` `Audacity`
 
-**[View Repository →](https://github.com/AxayRam/PCM-PULSE-CODE-MODULATIO-N)**
+**[View Repository →](https://github.com/AxayRam/pcm-audio-generator)**
 
 ---
 
