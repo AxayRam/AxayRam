@@ -32,7 +32,8 @@ Previously delivered a **smart home automation system** during an internship at 
 | Networking | LwIP TCP/IP stack, static IP configuration, Modbus TCP server, socket management |
 | Platforms | STM32F4 (Cortex-M4), ARM Cortex-M, ARM7 (NXP LPC2148), ESP32, AVR, Raspberry Pi |
 | PCB & EDA | Schematic design, EasyEDA, Gerber generation, BOM preparation, 3D PCB visualization |
-| Storage | Flash EEPROM emulation (log-structured), EEPROM drivers, non-volatile config management |
+| Storage | Flash EEPROM emulation (log-structured), EEPROM drivers, non-volatile config management, binary file persistence |
+| Data Structures | Dynamic arrays (`malloc`/`realloc`/`memmove`), singly linked lists, FIFO queues, LIFO stacks |
 | Security & Access Control | Password-protected modes, authentication lockout logic, role-based admin access, audit logging |
 | Linux | Shell scripting, GPIO, system programming, build tools |
 | Tools | STM32CubeIDE, STM32CubeMX, Keil µVision, Flash Magic, Proteus, GDB, logic analyzer, PICSimLab, Git, VS Code |
@@ -233,6 +234,23 @@ ARMv7-M Assembly · SysTick · QEMU · GDB
 `ARM Cortex-M Assembly` `RTOS Fundamentals` `Context Switching` `SysTick` `GDB` `QEMU`
 
 **[View Repository →](https://github.com/AxayRam/arm-cortexm-round-robin-scheduler)**
+
+---
+
+### 11) Hospital Management System in C
+**Modular C · Dynamic Arrays · Linked List · FIFO Queue · LIFO Stack · Binary Persistence**
+
+Multi-file hospital administration and clinical patient-flow system built in C on Linux (GCC), separating hospital setup (**Owner Portal**) from daily patient intake and triage (**User / Patient Portal**) with automatic multi-file binary persistence:
+
+- **Modular multi-file architecture** (`hospital.h`, `hospital.c`, `owner.h/.c`, `patient.h/.c`) sharing structured records and state cleanly across translation units
+- **Role-based PIN authentication** for Owner (`1234`) and User (`1111`) portals with a **3-attempt lockout**, plus an operational guard blocking User login until at least one department exists
+- **Owner Portal (`owner.c`):** Manages up to 5 departments and up to 5 doctors per department using dynamically resized heap arrays (`malloc`, `realloc`, `memmove`), while protecting the default `EMERGENCY` department at index `0` from deletion or duplication
+- **Patient Portal (`patient.c`):** Registers patients with auto-incrementing IDs in a **singly linked list**, manages a duplicate-free **FIFO waiting queue** (`front`/`rear`), and tracks consultations in a **LIFO history stack** (`top`) with direct dequeue-to-stack handoff and `peek` inspection
+- **Cascading delete & 4-file binary storage:** Deleting a patient by ID removes the record simultaneously across the registered list, waiting queue, and consulted stack; persists state across `hospital_owner.data`, `patient_list.data`, `patient_queue.data`, and `patient_consulted.data` with automatic startup reload and pointer sanitization
+
+`C` `Data Structures` `Linked List` `FIFO Queue` `LIFO Stack` `Dynamic Memory` `Binary File I/O` `Linux` `GCC`
+
+**[View Repository →](https://github.com/AxayRam/<your-hospital-repo-name>)**
 
 ---
 
