@@ -250,7 +250,7 @@ Multi-file hospital administration and clinical patient-flow system built in C o
 
 `C` `Data Structures` `Linked List` `FIFO Queue` `LIFO Stack` `Dynamic Memory` `Binary File I/O` `Linux` `GCC`
 
-**[View Repository →]([https://github.com/AxayRam/HOSPITAL_MANAGMENT](https://github.com/AxayRam/hospital-management-c-c-hospital-management-system))**
+**[View Repository →](https://github.com/AxayRam/hospital-management-c-c-hospital-management-system)**
 
 ---
 
